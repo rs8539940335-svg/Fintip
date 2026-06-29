@@ -1,0 +1,6 @@
+{
+  "name": "OmniSeller",
+  "description": "Real-time multi-marketplace seller dashboard (AJIO, Myntra, Amazon) with live inventory tracking, dynamic pricing suggestions, and automated order fulfillment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
